@@ -1,0 +1,40 @@
+@model IEnumerable<Produto>
+
+@{
+    ViewData["Title"] = "Produtos";
+}
+
+<h1>Produtos</h1>
+
+<p>
+    <a class="btn btn-primary mb-3" asp-action="Registro">Novo Produto</a>
+</p>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Id</th>
+            <th>Descrição</th>
+            <th>Preço</th>
+            <th>NCM</th>
+            <th>Quantidade</th>
+            <th>Ações</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var produto in Model)
+        {
+            <tr>
+                <td>@produto.Id</td>
+                <td>@produto.Descricao</td>
+                <td>@produto.Preco</td>
+                <td>@produto.NCM</td>
+                <td>@produto.Quantidade</td>
+                <td>
+                    <a class="btn btn-sm btn-warning" asp-action="Registro" asp-route-id="@produto.Id">Editar</a>
+                    <a class="btn btn-sm btn-danger" asp-action="Excluir" asp-route-id="@produto.Id">Excluir</a>
+                </td>
+            </tr>
+        }
+    </tbody>
+</table>

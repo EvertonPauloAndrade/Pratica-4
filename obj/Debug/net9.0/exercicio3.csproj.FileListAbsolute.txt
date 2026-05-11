@@ -1,0 +1,292 @@
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/appsettings.Development.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/appsettings.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.staticwebassets.runtime.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.staticwebassets.endpoints.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.deps.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.runtimeconfig.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.dll
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/bin/Debug/net9.0/exercicio3.pdb
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.GeneratedMSBuildEditorConfig.editorconfig
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.AssemblyInfoInputs.cache
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.AssemblyInfo.cs
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.csproj.CoreCompileInputs.cache
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.MvcApplicationPartsAssemblyInfo.cache
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.RazorAssemblyInfo.cache
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.RazorAssemblyInfo.cs
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/scopedcss/Views/Shared/_Layout.cshtml.rz.scp.css
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/scopedcss/bundle/exercicio3.styles.css
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/scopedcss/projectbundle/exercicio3.bundle.scp.css
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/bv8qe634zs-lugek5hnai.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/up2qxd61rx-61n19gt1b8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/qar233oghu-fr7q2aak1r.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/jf3avg2ne3-bqjiyaj88i.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/dje0vhb4hh-c2jlpeoesf.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/gglgyv8yi7-erw9l3u2r3.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/0ixvd24gxx-aexeepp0ev.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/1tzu8jzob6-d7shbmvgxk.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/q0rktpdul3-ausgxo2sd3.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/gihsi0bxlv-k8d9w2qqmf.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/wqgwn08lvv-cosvhxvwiu.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/xcvn31p18k-ub07r2b239.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/gdhxqtueid-fvhpjtyr6v.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/3c7q1xkh5b-b7pk76d08c.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/1e2py44aj6-fsbi9cje9m.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/vuf2z8t0f9-rzd6atqjts.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/48q6sg16o1-ee0r1s7dh0.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/xaescrc03s-dxx9fxp4il.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/oh6955z6bv-jd9uben2k1.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/blcnk1nmqe-khv3u5hwcm.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/626zsznxsn-r4e9w2rdcm.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/mj4sxz7hem-lcd1t2u6c8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/f7ned7kr4w-c2oey78nd0.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/2jmbrik0xu-tdbxkamptv.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/ryqlpuo0q8-j5mq2jizvt.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/b45zi2081k-06098lyss8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/4qmy8acl3z-nvvlpmu67g.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/1z7itsxh82-s35ty4nyc5.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/86u4by5zft-pj5nd1wqec.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/1i8co3phnn-46ein0sx1k.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/klcohh2lc5-v0zj4ognzu.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/2fpbwxeob9-37tfw0ft22.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/viaij4aawn-hrwsygsryq.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/x9uq44x3gs-pk9g2wxc8p.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/l3bg2lgkfh-ft3s53vfgj.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/b15scsd9b1-6cfz1n2cew.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/qctu8wooo3-6pdc2jztkx.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/0jxgb9wosx-493y06b0oq.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/omf873sj4b-iovd86k7lj.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/stn8yrtnio-vr1egmr9el.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/upfo1ikzpp-kbrnm935zg.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/fvcgjr0ziz-jj8uyg4cgr.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/rn28fb61oz-y7v9cxd14o.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/qf1s8bx5go-notf2xhcfb.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/it77uasy03-h1s4sie4z3.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/jr091p0iml-63fj8s7r0e.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/xkao7o3cwb-0j3bgjxly4.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/vjm5lcgjps-47otxtyo56.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/7xo4gtbrev-4v8eqarkd7.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/vtkhrfmi9t-l3n5xuwxn8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/2mjp75ekd6-ilo7uva0vt.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/pom0p94msn-qlccset4i1.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/q5zb5uukcm-lzl9nlhx6b.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/phyxa60qkd-ag7o75518u.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/mf5hnvxtm6-xzw0cte36n.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/bh1sz4suwi-0i3buxo5is.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/ripgiauoix-o1o13a6vjx.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/93biqiht17-ttgo8qnofa.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/gf4dppm5ab-2z0ns9nrw6.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/23cvt8tt66-muycvpuwrr.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/77ld8md9jm-87fc7y1x7t.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/ynvtm9x06o-jfsiqqwiad.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/xbph6yrhd9-gnu2it95o8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/compressed/yl35n8vc3g-gnu2it95o8.gz
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets.build.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets.development.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets.build.endpoints.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets/msbuild.exercicio3.Microsoft.AspNetCore.StaticWebAssets.props
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets/msbuild.exercicio3.Microsoft.AspNetCore.StaticWebAssetEndpoints.props
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets/msbuild.build.exercicio3.props
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets/msbuild.buildMultiTargeting.exercicio3.props
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets/msbuild.buildTransitive.exercicio3.props
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/staticwebassets.pack.json
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.dll
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/refint/exercicio3.dll
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.pdb
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/exercicio3.genruntimeconfig.cache
+/home/anna-kelly/Universidade/desenvolvimento web |/exercicio3/obj/Debug/net9.0/ref/exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\appsettings.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.staticwebassets.runtime.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.staticwebassets.endpoints.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.exe
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.deps.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.runtimeconfig.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\bin\Debug\net9.0\exercicio3.pdb
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.AssemblyInfoInputs.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.AssemblyInfo.cs
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.csproj.CoreCompileInputs.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.RazorAssemblyInfo.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.RazorAssemblyInfo.cs
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\scopedcss\bundle\exercicio3.styles.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\scopedcss\projectbundle\exercicio3.bundle.scp.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\9wxmb6cr93-{0}-lugek5hnai-lugek5hnai.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\t9twui6rww-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\3jrrxmpfko-{0}-fr7q2aak1r-fr7q2aak1r.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\fkw8b9twgy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\d1pbmxfxss-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\w1dvrekgxk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\s2zubvbb25-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\vmbwfjad1t-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\bpty1bu1ky-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\7j9n1rdlil-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\im906d2q3l-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\e6zcwmomcn-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\du38n9euaa-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\2ga672x9ax-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\b3xl4reqdi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\qp7xhipms3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\xhf003epkf-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\0his38be04-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\1gj2hh27lr-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\2luter2ctn-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\13mznh8509-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\ox97idxlou-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\wiveo9ig7g-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\dpi0oernhe-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\96wp0r8o0n-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\6x3rjnhijn-{0}-06098lyss8-06098lyss8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\lut9vyphir-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\qom8ik7vxh-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\yp0xd2ayai-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\pk6et79ef5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\h1x4aazz1x-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\qd9o09tqvi-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\ne6fswxixm-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\b5leyro0so-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\1uobzbrslo-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\kos4qw68w4-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\xbuabzvtm2-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\r8mx32iskk-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\h5v7laxzmx-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\5sgvn700rf-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\vmeww60qvw-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\4fekphnui9-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\y69bwondqd-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\amy9kdzp78-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\eivqqqusfg-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\4batvvlu1l-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\odtjptguct-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\vcmexpms5q-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\l2i3vtx4u3-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\jwitwwuscn-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\9ui40vsl93-{0}-ilo7uva0vt-ilo7uva0vt.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\7e7g89d03t-{0}-qlccset4i1-qlccset4i1.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\6ryesyvs7h-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\be22jj761o-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\rliy4804xn-{0}-xzw0cte36n-xzw0cte36n.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\kj6t55nqhc-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\it3uvw5bm4-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\aqdhq62y5f-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\ny63jwgyyh-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\yz55eqssoo-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\q5hsig7my7-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\60l9zaaynu-{0}-jfsiqqwiad-jfsiqqwiad.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\wmo0crobqs-{0}-d8887zxf2s-d8887zxf2s.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\compressed\dhbso6fen4-{0}-d8887zxf2s-d8887zxf2s.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\staticwebassets.upToDateCheck.txt
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\refint\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.pdb
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\exercicio3.genruntimeconfig.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Codigos\Alunos\Lista de Exericios 3\ANA KELLY OLIVEIRA MIRANDA\exercicio3\obj\Debug\net9.0\ref\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\appsettings.Development.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\appsettings.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.staticwebassets.endpoints.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.staticwebassets.runtime.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.exe
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.deps.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.runtimeconfig.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\bin\Debug\net9.0\exercicio3.pdb
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\rpswa.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.AssemblyInfoInputs.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.AssemblyInfo.cs
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.csproj.CoreCompileInputs.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.MvcApplicationPartsAssemblyInfo.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.RazorAssemblyInfo.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.RazorAssemblyInfo.cs
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\rjimswa.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\rjsmrazor.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\rjsmcshtml.dswa.cache.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\scopedcss\Views\Shared\_Layout.cshtml.rz.scp.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\scopedcss\bundle\exercicio3.styles.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\scopedcss\projectbundle\exercicio3.bundle.scp.css
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\9wxmb6cr93-{0}-lugek5hnai-lugek5hnai.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\t9twui6rww-{0}-61n19gt1b8-61n19gt1b8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\3jrrxmpfko-{0}-fr7q2aak1r-fr7q2aak1r.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\fkw8b9twgy-{0}-bqjiyaj88i-bqjiyaj88i.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\d1pbmxfxss-{0}-c2jlpeoesf-c2jlpeoesf.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\w1dvrekgxk-{0}-erw9l3u2r3-erw9l3u2r3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\s2zubvbb25-{0}-aexeepp0ev-aexeepp0ev.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\vmbwfjad1t-{0}-d7shbmvgxk-d7shbmvgxk.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\bpty1bu1ky-{0}-ausgxo2sd3-ausgxo2sd3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\7j9n1rdlil-{0}-k8d9w2qqmf-k8d9w2qqmf.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\im906d2q3l-{0}-cosvhxvwiu-cosvhxvwiu.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\e6zcwmomcn-{0}-ub07r2b239-ub07r2b239.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\du38n9euaa-{0}-fvhpjtyr6v-fvhpjtyr6v.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\2ga672x9ax-{0}-b7pk76d08c-b7pk76d08c.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\b3xl4reqdi-{0}-fsbi9cje9m-fsbi9cje9m.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\qp7xhipms3-{0}-rzd6atqjts-rzd6atqjts.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\xhf003epkf-{0}-ee0r1s7dh0-ee0r1s7dh0.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\0his38be04-{0}-dxx9fxp4il-dxx9fxp4il.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\1gj2hh27lr-{0}-jd9uben2k1-jd9uben2k1.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\2luter2ctn-{0}-khv3u5hwcm-khv3u5hwcm.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\13mznh8509-{0}-r4e9w2rdcm-r4e9w2rdcm.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\ox97idxlou-{0}-lcd1t2u6c8-lcd1t2u6c8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\wiveo9ig7g-{0}-c2oey78nd0-c2oey78nd0.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\dpi0oernhe-{0}-tdbxkamptv-tdbxkamptv.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\96wp0r8o0n-{0}-j5mq2jizvt-j5mq2jizvt.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\6x3rjnhijn-{0}-06098lyss8-06098lyss8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\lut9vyphir-{0}-nvvlpmu67g-nvvlpmu67g.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\qom8ik7vxh-{0}-s35ty4nyc5-s35ty4nyc5.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\yp0xd2ayai-{0}-pj5nd1wqec-pj5nd1wqec.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\pk6et79ef5-{0}-46ein0sx1k-46ein0sx1k.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\h1x4aazz1x-{0}-v0zj4ognzu-v0zj4ognzu.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\qd9o09tqvi-{0}-37tfw0ft22-37tfw0ft22.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\ne6fswxixm-{0}-hrwsygsryq-hrwsygsryq.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\b5leyro0so-{0}-pk9g2wxc8p-pk9g2wxc8p.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\1uobzbrslo-{0}-ft3s53vfgj-ft3s53vfgj.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\kos4qw68w4-{0}-6cfz1n2cew-6cfz1n2cew.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\xbuabzvtm2-{0}-6pdc2jztkx-6pdc2jztkx.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\r8mx32iskk-{0}-493y06b0oq-493y06b0oq.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\h5v7laxzmx-{0}-iovd86k7lj-iovd86k7lj.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\5sgvn700rf-{0}-vr1egmr9el-vr1egmr9el.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\vmeww60qvw-{0}-kbrnm935zg-kbrnm935zg.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\4fekphnui9-{0}-jj8uyg4cgr-jj8uyg4cgr.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\y69bwondqd-{0}-y7v9cxd14o-y7v9cxd14o.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\amy9kdzp78-{0}-notf2xhcfb-notf2xhcfb.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\eivqqqusfg-{0}-h1s4sie4z3-h1s4sie4z3.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\4batvvlu1l-{0}-63fj8s7r0e-63fj8s7r0e.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\odtjptguct-{0}-0j3bgjxly4-0j3bgjxly4.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\vcmexpms5q-{0}-47otxtyo56-47otxtyo56.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\l2i3vtx4u3-{0}-4v8eqarkd7-4v8eqarkd7.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\jwitwwuscn-{0}-l3n5xuwxn8-l3n5xuwxn8.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\9ui40vsl93-{0}-ilo7uva0vt-ilo7uva0vt.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\7e7g89d03t-{0}-qlccset4i1-qlccset4i1.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\6ryesyvs7h-{0}-lzl9nlhx6b-lzl9nlhx6b.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\be22jj761o-{0}-ag7o75518u-ag7o75518u.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\rliy4804xn-{0}-xzw0cte36n-xzw0cte36n.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\kj6t55nqhc-{0}-0i3buxo5is-0i3buxo5is.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\it3uvw5bm4-{0}-o1o13a6vjx-o1o13a6vjx.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\aqdhq62y5f-{0}-ttgo8qnofa-ttgo8qnofa.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\ny63jwgyyh-{0}-2z0ns9nrw6-2z0ns9nrw6.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\yz55eqssoo-{0}-muycvpuwrr-muycvpuwrr.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\q5hsig7my7-{0}-87fc7y1x7t-87fc7y1x7t.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\60l9zaaynu-{0}-jfsiqqwiad-jfsiqqwiad.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\wmo0crobqs-{0}-d8887zxf2s-d8887zxf2s.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\compressed\dhbso6fen4-{0}-d8887zxf2s-d8887zxf2s.gz
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\staticwebassets.build.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\staticwebassets.build.json.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\staticwebassets.development.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\staticwebassets.build.endpoints.json
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\swae.build.ex.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\refint\exercicio3.dll
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.pdb
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\exercicio3.genruntimeconfig.cache
+C:\Users\hygor\OneDrive\Documentos\UEG\2026-01\PROGRAMAÇÃO WEB I\Lista de Exercicios 3\obj\Debug\net9.0\ref\exercicio3.dll

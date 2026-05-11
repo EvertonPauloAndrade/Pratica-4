@@ -1,0 +1,50 @@
+@model PessoaViewModel
+@{
+    ViewBag.Title = "Cadastro Pessoa";
+}
+
+<h2>@ViewBag.Title</h2>
+
+<form asp-action="Salvar" method="post">
+    <input type="hidden" asp-for="Id" />
+    <input type="hidden" asp-for="IdsVeiculos" />
+    <input type="hidden" asp-for="Veiculos" />
+    
+    <div class="form-group mb-3">
+        <label class="form-label">Nome</label>
+        <input class="form-control" type="text" asp-for="Nome" />
+        <span asp-validation-for="Nome" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">Sobrenome</label>
+        <input class="form-control" type="text" asp-for="Sobrenome" />
+        <span asp-validation-for="Sobrenome" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">Endereço</label>
+        <input class="form-control" type="text" asp-for="Endereco" />
+        <span asp-validation-for="Endereco" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">Cidade</label>
+        <input class="form-control" type="text" asp-for="Cidade" />
+        <span asp-validation-for="Cidade" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">CEP</label>
+        <input class="form-control" type="text" asp-for="Cep" />
+        <span asp-validation-for="Cep" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">Telefone</label>
+        <input class="form-control" type="text" asp-for="Telefone" />
+        <span asp-validation-for="Telefone" class="text-danger"></span>
+    </div>
+    <div class="form-group mb-3">
+        <label class="form-label">Veiculos</label>
+        <select class="form-control" asp-for="IdsVeiculos" asp-items="Model.Veiculos" multiple="multiple"></select>
+    </div>
+    <div class="form-group">
+        <input class="btn btn-primary" type="submit" value="Salvar" />
+    </div>
+</form>
